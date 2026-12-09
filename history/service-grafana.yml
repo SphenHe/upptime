@@ -1,7 +1,7 @@
 url: https://grafana.sphenhe.me/api/health
 status: up
 code: 200
-responseTime: 645
-lastUpdated: 2026-12-08T08:00:43.768Z
+responseTime: 564
+lastUpdated: 2026-12-09T07:29:06.381Z
 startTime: 2026-10-21T06:54:06.005Z
 generator: Upptime <https://github.com/upptime/upptime>
